@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  .h-font{
+    font-family: 'Merienda', cursive;
+  }
+   
+  .custom-bg{
+   background-color: #6610f2;
+   border: 1px solid #6610f2;
+  }
+  .custom-bg:hover{
+   background-color:rgb(16, 242, 155);
+   border-color: rgb(16, 242, 155);
+  }
+
+  .h-line{
+    width: 150px;
+    margin: 0 auto;
+    height: 1.7px;
+  }
+
+  .custom-alert{
+    position: fixed;
+    top: 25px;
+    right: 25px;
+  }
+
+
+  
